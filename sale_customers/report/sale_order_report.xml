@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <template id="sale_order_custom_ref_simple"
+              inherit_id="sale.report_saleorder_document">
+
+
+        <xpath expr="//div[@class='page']" position="inside">
+
+            <p>
+                <strong>Customer Reference:</strong>
+                <span t-esc="doc.customer_reference or ''"/>
+            </p>
+
+                <p>
+                <strong>Sale Manager:</strong>
+                <span t-esc="doc.sale_manager_id.name or ''"/>
+            </p>
+
+
+
+
+        </xpath>
+
+    </template>
+</odoo>

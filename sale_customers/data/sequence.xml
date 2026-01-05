@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <record id="seq_sale_customer_reference" model="ir.sequence">
+        <field name="name">Sale Customer Reference</field>
+        <field name="code">sale.order.customer.reference</field>
+        <field name="prefix">CR-</field>
+        <field name="padding">3</field>
+        <field name="implementation">standard</field>
+    </record>
+</odoo>

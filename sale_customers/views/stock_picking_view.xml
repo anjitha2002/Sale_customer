@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_stock_picking_form_inherit_customer_reference" model="ir.ui.view">
+        <field name="name">stock.picking.form.inherit.customer.reference</field>
+        <field name="model">stock.picking</field>
+        <field name="inherit_id" ref="stock.view_picking_form"/>
+        <field name="arch" type="xml">
+
+            <data>
+                <xpath expr="//field[@name='partner_id']" position="after">
+
+                    <field name="customer_reference"/>
+                    <field name="sale_manager_id"/>
+                    <field name="sales_tag_ids" widget="many2many_tags"/>
+
+                </xpath>
+            </data>
+
+
+        </field>
+    </record>
+</odoo>

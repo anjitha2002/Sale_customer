@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+
+    <record id="view_wizard_address_form" model="ir.ui.view">
+        <field name="name">Wizard Address Address</field>
+        <field name="model">sale.address.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Add Address">
+                <group>
+                    <group>
+                        <field name="partner_shipping_id"/>
+
+                    </group>
+                    <footer>
+                        <button name="action_confirm"
+                        type="object"
+                        string="confirm"
+                        class="btn-primary"
+                        />
+                        <button string="Cancle"
+                        special="cancel"
+                                class="btn-secondary"/>
+                    </footer>
+                </group>
+
+            </form>
+        </field>
+    </record>
+
+    <record id="view_wizard_address_action" model="ir.actions.act_window">
+        <field name="name">Add Delivery Address</field>
+        <field name="res_model">sale.address.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+
+    </record>
+</odoo>
